@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Données personnelles Degiro
+*.csv
+*.xlsx
+*.xls
+
+# Fichiers macOS / IDE
+.DS_Store
+.streamlit/secrets.toml
+.env
+
+# Mappings ISIN -> ticker spécifiques à chaque utilisateur
+tickers_user.json
